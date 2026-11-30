@@ -141,24 +141,46 @@ def media(entry):
     return entry.get("video") or entry["image"]
 
 
-def next_product(posted):
+BOOST = 10  # boosted entries (wedding, shagun) come round this many posts sooner
+
+
+def next_product(posted, video=None):
     """The product posted longest ago (never-posted first), skipping any
     photo that went out in the last 3 days. Season products (those with an
-    "until" date, like Christmas) come before everything else while in date."""
+    "until" date, like Christmas) come before everything else while in date.
+    With video=True only Reels are picked, ordered by when they last went out
+    (queued or rotated), with "boost" entries coming round sooner; with
+    video=False only photos are picked."""
     if not PRODUCTS.exists():
         return None
     today = datetime.now(IST).date().isoformat()
     products = [p for p in json.loads(PRODUCTS.read_text()) if p.get("until", "9999") >= today]
+    if video is not None:
+        products = [p for p in products if bool(p.get("video")) == video]
     cutoff = (datetime.now(IST) - timedelta(days=3)).isoformat()
     recent = [p["key"] for p in posted if p["posted_at"] >= cutoff]
+    fresh = [p for p in products if not any(k.endswith(media(p)) for k in recent)]
+    if not fresh:
+        return None
+    if video:
+        def last_out(p):
+            hits = [i for i, e in enumerate(posted) if not e.get("failed") and e["key"].endswith(media(p))]
+            return (hits[-1] if hits else -len(posted)) - (BOOST if p.get("boost") else 0)
+        return min(fresh, key=last_out)
     last = {}
     for i, p in enumerate(posted):
         if p["key"].startswith("product:"):
             last[p["key"][8:]] = i
-    fresh = [p for p in products if not any(k.endswith(media(p)) for k in recent)]
-    if not fresh:
-        return None
     return min(fresh, key=lambda p: ("until" not in p, last.get(media(p), -1), p.get("until", "")))
+
+
+def reel_due(posted):
+    """One Reel a day: Reels reach far more people than photo cards (insights,
+    2026-11-30), so the day's first rotated post is a Reel unless a Reel
+    (queued or rotated) already went out today; the other slot stays a photo."""
+    today = datetime.now(IST).date().isoformat()
+    return not any(p["posted_at"].startswith(today) and not p.get("failed") and p["key"].endswith(".mp4")
+                   for p in posted)
 
 
 def slot_due(posted):
@@ -204,7 +226,8 @@ def main():
             post = due.pop(0)
             key = post["date"] + media(post)
         else:
-            post = next_product(posted)
+            post = (next_product(posted, video=reel_due(posted))
+                    or next_product(posted))
             if not post:
                 print(f"Nothing due on {today}.")
                 return
