@@ -252,8 +252,33 @@ def main():
     sys.exit("Three posts in a row failed; see above.")
 
 
+PROMPTS = [  # (words in the title or caption, closing line that asks for a comment)
+    (("christmas", "nativity", "poinsettia", "xmas"), "Comment XMAS and we'll send you prices 🎄"),
+    (("wedding",), "Comment WEDDING and we'll send you designs and prices 💌"),
+    (("invit",), "Comment INVITE and we'll send you designs and prices 💌"),
+    (("shagun", "envelope"), "Which design would you pick? Tell us in the comments 👇"),
+    (("calendar", "2027"), "Comment 2027 for bulk prices with your logo 📅"),
+    (("bookmark",), "Which one would you keep for yourself? Tell us below 👇"),
+]
+
+
+def with_prompt(post):
+    """The caption with a comment prompt before the hashtags (no post had any
+    comments by 2026-11-30), unless it already ends by asking for one."""
+    caption = post["caption"]
+    if "comment" in caption.lower():
+        return caption
+    text = (post.get("title") or caption.split("\n\n")[0]).lower()  # a queued post has no title
+    line = next((l for words, l in PROMPTS if any(w in text for w in words)),
+                "Which one would you gift? Tell us in the comments 👇")
+    parts = caption.rsplit("\n\n", 1)
+    if len(parts) == 2 and parts[1].lstrip().startswith("#"):
+        return f"{parts[0]}\n\n{line}\n\n{parts[1]}"
+    return f"{caption}\n\n{line}"
+
+
 def publish(user, token, post):
-    params = {"caption": post["caption"], "access_token": token}
+    params = {"caption": with_prompt(post), "access_token": token}
     if post.get("video"):
         params.update(media_type="REELS", video_url=post["video"], share_to_feed="true")
     else:
