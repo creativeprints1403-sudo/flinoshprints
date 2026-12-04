@@ -48,7 +48,7 @@ SHORTS = [
 
 TIP = {"label": "Try this:"}
 ADCUT = {"label": "How it works:", "end": ["Your ad,", "ready in", "2 minutes."],
-         "cta": "Try 3 videos free: adcut.onrender.com"}
+         "cta": "Packs from Rs 499: adcut.onrender.com"}
 
 SHORTS += [
     ("money-50-30-20", "SPLIT|your salary like this.", "Salary gone by the 20th?",
@@ -89,7 +89,7 @@ SHORTS += [
      "Speak to customers in their own language.", ADCUT),
     ("adcut-pricing", "VIDEO|ads from Rs 20 each.", "Editors charge thousands per video.",
      "Rs 499 for 10 videos. Rs 1,499 for 50. Rs 3,999 for 200. Pay once, no subscription.",
-     "First 3 videos free, no card.", dict(ADCUT, label="Pricing:")),
+     "Buy a pack once. Use it anytime.", dict(ADCUT, label="Pricing:")),
 ]
 
 def font(name, size):
