@@ -113,6 +113,26 @@ def amazon_listings(have):
         }
 
 
+def printable_pins():
+    """Digital printables sold on Etsy and Payhip (social/printables-pins.json).
+    Each product gets one pin linking to Payhip and one (with a different image)
+    linking to Etsy; "from" dates release them a few a day, Christmas first."""
+    path = ROOT / "social" / "printables-pins.json"
+    if not path.exists():
+        return
+    for p in json.loads(path.read_text()):
+        if p["from"] > TODAY:
+            continue
+        yield {
+            "guid": p["image"],
+            "title": p["title"],
+            "description": p["description"],
+            "image": p["image"],
+            "alt": p["title"].split(" | ")[0] + " printable by Flinosh Prints",
+            "link": p["link"],
+        }
+
+
 def idea_pages():
     for path in sorted((ROOT / "ideas").glob("*.html")):
         page = path.read_text()
@@ -157,6 +177,7 @@ def main():
         have.update(re.findall(r"/dp/([A-Z0-9]{10})", it["link"]))
     items += list(amazon_products(have))
     items += list(amazon_listings(have))
+    items += list(printable_pins())
     seen = json.loads(DATES.read_text()) if DATES.exists() else {}
     for it in items:
         seen.setdefault(it["guid"], TODAY)
