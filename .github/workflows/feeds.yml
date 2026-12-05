@@ -1,7 +1,8 @@
 name: Pinterest feed
 
 # Rebuilds feed.xml every morning so the Amazon listings in
-# social/amazon-listings.json reach Pinterest a few a day.
+# social/amazon-listings.json and social/printables-pins.json (Etsy + Payhip)
+# reach Pinterest a few a day.
 on:
   schedule:
     - cron: "15 0 * * *"  # 05:45 IST
@@ -25,7 +26,7 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
             git add feed.xml scripts/feed-dates.json sitemap.xml
-            git commit -m "Release today's Amazon pins"
+            git commit -m "Release today's Pinterest pins"
             git pull --rebase -q origin main
             git push
           fi
