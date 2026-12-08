@@ -22,6 +22,12 @@ W, H, FPS = 1080, 1920, 30
 CHANNEL = os.environ.get("KIDS_CHANNEL_NAME", "Bolt & Momo")
 FONT = str(ROOT / "assets/fonts/Outfit-Bold.ttf")
 FONT_R = str(ROOT / "assets/fonts/Outfit-Regular.ttf")
+FONT_HI = str(ROOT / "assets/fonts/Baloo2-Variable.ttf")  # Hindi (Devanagari) and Latin
+LANG = "en"  # set per episode by render()
+TEXT = {
+    "en": {"more": "More fun with {}!", "end": "Great job, friend!", "names": ["Bolt", "Momo"]},
+    "hi": {"more": "बोल्ट और मोमो के साथ और मज़ा!", "end": "शाबाश, दोस्त!", "names": ["बोल्ट", "मोमो"]},
+}
 EMOJI = next((p for p in ("/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf",
                           "/usr/share/fonts/noto/NotoColorEmoji.ttf") if os.path.exists(p)),
              "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf")
@@ -32,9 +38,14 @@ MOMO_C = (150, 105, 200)
 
 _fonts = {}
 def font(size, bold=True):
-    key = (size, bold)
+    key = (size, bold, LANG)
     if key not in _fonts:
-        _fonts[key] = ImageFont.truetype(FONT if bold else FONT_R, size)
+        if LANG == "hi":
+            f = ImageFont.truetype(FONT_HI, size)
+            f.set_variation_by_name("ExtraBold" if bold else "Medium")
+        else:
+            f = ImageFont.truetype(FONT if bold else FONT_R, size)
+        _fonts[key] = f
     return _fonts[key]
 
 _emoji_cache = {}
@@ -218,10 +229,28 @@ KOKORO_VOICES = ["af", "af_bella", "af_nicole", "af_sarah", "af_sky", "am_adam",
                  "am_michael", "bf_emma", "bf_isabella", "bm_george", "bm_lewis"]
 # voice, pitch factor (cartoon lift), speaking speed
 CAST = {"bolt": ("am_michael", 1.10, 1.05), "momo": ("af_sky", 1.18, 1.0)}
+# Hindi uses the free multi-language Kokoro v1.0 model (KIDS_KOKORO_MULTI_DIR, default models/kokoro-multi)
+KOKORO_MULTI = Path(os.environ.get("KIDS_KOKORO_MULTI_DIR", ROOT / "models" / "kokoro-multi"))
+CAST_HI = {"bolt": ("hm_omega", 1.10, 1.0), "momo": ("hf_beta", 1.12, 1.0)}
 _tts = None
+_tts_hi = None
 
 def has_voice():
-    return (KOKORO / "voices.bin").exists()
+    return ((KOKORO_MULTI if LANG == "hi" else KOKORO) / "voices.bin").exists()
+
+def hindi_tts():
+    global _tts_hi
+    if _tts_hi is None:
+        import sherpa_onnx
+        names = {"hf_alpha": 31, "hf_beta": 32, "hm_omega": 33, "hm_psi": 34}  # speaker ids in kokoro v1.0
+        _tts_hi = (sherpa_onnx.OfflineTts(sherpa_onnx.OfflineTtsConfig(
+            model=sherpa_onnx.OfflineTtsModelConfig(
+                kokoro=sherpa_onnx.OfflineTtsKokoroModelConfig(
+                    model=str(KOKORO_MULTI / "model.onnx"), voices=str(KOKORO_MULTI / "voices.bin"),
+                    tokens=str(KOKORO_MULTI / "tokens.txt"), data_dir=str(KOKORO_MULTI / "espeak-ng-data"),
+                    lexicon=str(KOKORO_MULTI / "lexicon-us-en.txt"), lang="hi"),
+                num_threads=os.cpu_count() or 2))), names)
+    return _tts_hi
 
 def spoken(text):
     text = re.sub(r"\bAI\b", "A.I.", text)
@@ -232,6 +261,11 @@ def speak(who, text, tmp):
     global _tts
     if not has_voice():
         return None
+    if LANG == "hi":
+        tts, names = hindi_tts()
+        voice, pitch, speed = CAST_HI.get(who, CAST_HI["bolt"])
+        a = tts.generate(text, sid=names[voice], speed=speed)
+        return _pitch(a, pitch, tmp)
     if _tts is None:
         import sherpa_onnx
         model = next(p for p in ("model.int8.onnx", "model.onnx") if (KOKORO / p).exists())
@@ -243,6 +277,9 @@ def speak(who, text, tmp):
                 num_threads=os.cpu_count() or 2)))
     voice, pitch, speed = CAST.get(who, CAST["bolt"])
     a = _tts.generate(spoken(text), sid=KOKORO_VOICES.index(voice), speed=speed)
+    return _pitch(a, pitch, tmp)
+
+def _pitch(a, pitch, tmp):
     raw = os.path.join(tmp, "_line_in.wav")
     out = os.path.join(tmp, "_line_out.raw")
     write_wav(raw, np.asarray(a.samples, dtype=np.float32), a.sample_rate)
@@ -521,6 +558,8 @@ def plan(ep, tmp):
     return timeline, t0
 
 def render(ep, out_dir):
+    global LANG
+    LANG = ep.get("lang", "en")
     tmp = out_dir
     timeline, t_end = plan(ep, tmp)
     end_card = 3.0
@@ -575,13 +614,13 @@ def render(ep, out_dir):
             zoom = 1 + 0.03 * math.exp(-lt * 5)
         elif t >= t_end:
             et = (t - t_end) / end_card
-            draw_prop(frame, {"items": ["@bolt", "@momo"], "labels": ["Bolt", "Momo"]}, et * 2)
+            draw_prop(frame, {"items": ["@bolt", "@momo"], "labels": TEXT[LANG]["names"]}, et * 2)
             sparkles(frame, t - t_end, seed + 99)
             d = ImageDraw.Draw(frame)
             panel = (70, 1040, 1010, 1290)
             rounded(d, panel, 46, fill=ORANGE)
             f = font(70)
-            for i, line in enumerate([ep.get("end") or "Great job, friend!", f"More fun with {CHANNEL}!"]):
+            for i, line in enumerate([ep.get("end") or TEXT[LANG]["end"], TEXT[LANG]["more"].format(CHANNEL)]):
                 lf = f if f.getlength(line) < 900 else font(56)
                 lw = lf.getlength(line)
                 d.text((W / 2 - lw / 2, 1080 + i * 86), line, font=lf, fill=(255, 255, 255))
