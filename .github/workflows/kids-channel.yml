@@ -1,0 +1,96 @@
+name: Kids channel (Bolt & Momo)
+
+# Makes the next Bolt & Momo cartoon from scripts/kids-episodes.json, with free Kokoro voices,
+# and uploads it to the kids' channel marked "made for kids". Free: runs on GitHub Actions.
+on:
+  schedule:
+    - cron: "30 4 * * *"    # 10:00 IST
+    - cron: "30 8 * * *"    # 14:00 IST
+    - cron: "30 12 * * *"   # 18:00 IST
+    - cron: "30 2 * * 0"    # Sunday 08:00 IST: weekly long compilations (English and Hindi)
+  workflow_dispatch:
+    inputs:
+      preview_only:
+        description: "Only make videos to watch (download them from this run), don't upload"
+        type: boolean
+        default: false
+      how_many:
+        description: "Preview: how many upcoming episodes to make"
+        type: string
+        default: "3"
+      episode:
+        description: "Preview: one episode id to make (optional)"
+        type: string
+        default: ""
+      compilation:
+        description: "Make this week's long compilation videos now instead"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency: kids-channel
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install ffmpeg, emoji font and Python packages
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji
+          python3 -m pip install --quiet numpy pillow sherpa-onnx==1.12.26
+      - name: Cache the voice model
+        uses: actions/cache@v4
+        with:
+          path: |
+            models/kokoro
+            models/kokoro-multi
+          key: kokoro-en-v0_19-multi-v1_0
+      - name: Download the free Kokoro voice model
+        run: |
+          if [ ! -f models/kokoro/voices.bin ]; then
+            mkdir -p models
+            curl -sSL https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-en-v0_19.tar.bz2 | tar xj -C models
+            mv models/kokoro-en-v0_19 models/kokoro
+          fi
+          if [ ! -f models/kokoro-multi/voices.bin ]; then   # Hindi voices
+            mkdir -p models
+            curl -sSL https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-multi-lang-v1_0.tar.bz2 | tar xj -C models
+            mv models/kokoro-multi-lang-v1_0 models/kokoro-multi
+          fi
+      - name: Make (and upload) the next episode
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.KIDS_YT_REFRESH_TOKEN }}
+          KIDS_EPISODE: ${{ inputs.episode }}
+        run: |
+          if [ "${{ inputs.preview_only }}" = "true" ]; then
+            python3 scripts/kids_channel.py --preview "${{ inputs.how_many || '3' }}"
+          elif [ "${{ github.event.schedule }}" = "30 2 * * 0" ] || [ "${{ inputs.compilation }}" = "true" ]; then
+            python3 scripts/kids_channel.py --compilation en
+            python3 scripts/kids_channel.py --compilation hi
+          else
+            python3 scripts/kids_channel.py
+          fi
+      - name: Keep the videos for 14 days (download from this run's page)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: kids-videos
+          path: out/kids/*.mp4
+          if-no-files-found: ignore
+          retention-days: 14
+      - name: Record what was uploaded
+        if: always()
+        run: |
+          if [ -n "$(git status --porcelain social/kids-posted.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+            git add social/kids-posted.json
+            git commit -m "Record kids channel upload"
+            git pull --rebase -q origin main
+            git push
+          fi

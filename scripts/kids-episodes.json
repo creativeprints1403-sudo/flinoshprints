@@ -1,5 +1,218 @@
 [
  {
+  "id": "kids-guess-1-farm-sounds",
+  "title": "Guess the animal sound!",
+  "series": "Guess Who?",
+  "scene": "farm",
+  "seed": 11,
+  "beats": [
+   {
+    "who": "momo",
+    "say": "Let's play a game! Guess who makes this sound.",
+    "prop": {
+     "items": [
+      "🎧",
+      "❓"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "Moo! Moo! Who says moo?",
+    "prop": {
+     "items": [
+      "❓"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "It's a cow! Great job!",
+    "prop": {
+     "items": [
+      "🐄"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "Next one. Oink! Oink!",
+    "prop": {
+     "items": [
+      "❓"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "A pig! Pigs love mud baths.",
+    "prop": {
+     "items": [
+      "🐖"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "Last one. Baa! Baa!",
+    "prop": {
+     "items": [
+      "❓"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "A sheep! Fluffy and soft!",
+    "prop": {
+     "items": [
+      "🐑"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "How many did you get right?",
+    "prop": {
+     "items": [
+      "🏆"
+     ]
+    }
+   }
+  ],
+  "end": "You're a sound detective!",
+  "yt_title": "Guess the animal sound! | Bolt & Momo Guess Who? #shorts",
+  "description": "Guess the animal sound with Bolt the robot and Momo the owl! Moo, oink and baa: can you guess them all before the timer ends? A fun farm animal quiz for kids.",
+  "tags": [
+   "animal sounds for kids",
+   "guess the animal",
+   "farm animals",
+   "kids quiz",
+   "cartoon for kids",
+   "Bolt and Momo",
+   "preschool learning"
+  ]
+ },
+ {
+  "id": "kids-guess-1-farm-sounds-hi",
+  "title": "जानवर की आवाज़ पहचानो!",
+  "series": "पहचानो कौन?",
+  "scene": "farm",
+  "seed": 11,
+  "beats": [
+   {
+    "who": "momo",
+    "say": "चलो एक खेल खेलते हैं! बताओ यह आवाज़ किसकी है।",
+    "prop": {
+     "items": [
+      "🎧",
+      "❓"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "मू! मू! कौन बोलता है मू?",
+    "prop": {
+     "items": [
+      "❓"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "गाय! बहुत बढ़िया!",
+    "prop": {
+     "items": [
+      "🐄"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "अगली आवाज़। ओइंक! ओइंक!",
+    "prop": {
+     "items": [
+      "❓"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "सूअर! सूअर को कीचड़ में नहाना पसंद है।",
+    "prop": {
+     "items": [
+      "🐖"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "आख़िरी आवाज़। बा! बा!",
+    "prop": {
+     "items": [
+      "❓"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "भेड़! नरम और मुलायम!",
+    "prop": {
+     "items": [
+      "🐑"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "तुमने कितने सही बताए?",
+    "prop": {
+     "items": [
+      "🏆"
+     ]
+    }
+   }
+  ],
+  "end": "तुम आवाज़ जासूस हो!",
+  "yt_title": "जानवर की आवाज़ पहचानो! | बोल्ट और मोमो #shorts",
+  "description": "बोल्ट रोबोट और मोमो उल्लू के साथ जानवरों की आवाज़ पहचानो! गाय, सूअर और भेड़: टाइमर खत्म होने से पहले बताओ। बच्चों के लिए मज़ेदार खेत वाला क्विज़।",
+  "tags": [
+   "जानवरों की आवाज़",
+   "बच्चों के लिए कार्टून",
+   "हिंदी कार्टून",
+   "animal sounds in hindi",
+   "kids quiz hindi",
+   "Bolt and Momo",
+   "बच्चों की पढ़ाई"
+  ],
+  "lang": "hi"
+ },
+ {
   "id": "kids-ai-1-what-is-ai",
   "title": "What is AI?",
   "icon": [
@@ -88,7 +301,250 @@
    }
   ],
   "series": "AI for Kids",
-  "end": "AI for Kids!"
+  "end": "AI for Kids!",
+  "scene": "park",
+  "yt_title": "What is AI? | Bolt & Momo AI for Kids #shorts",
+  "description": "What is AI? Bolt the robot and Momo the owl explain Artificial Intelligence for kids: a computer that learns from examples, just like you!",
+  "tags": [
+   "AI for kids",
+   "what is AI",
+   "artificial intelligence for kids",
+   "kids learning",
+   "cartoon for kids",
+   "Bolt and Momo",
+   "educational videos"
+  ]
+ },
+ {
+  "id": "kids-colors-1-mix-colors",
+  "title": "Mix two colours, get a new one!",
+  "series": "Colour Magic",
+  "scene": "park",
+  "seed": 12,
+  "beats": [
+   {
+    "who": "bolt",
+    "say": "Let's mix colours like magic!",
+    "prop": {
+     "items": [
+      "🎨"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "Red and yellow make...",
+    "prop": {
+     "items": [
+      "🔴",
+      "➕",
+      "🟡"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "Orange! Like a juicy orange.",
+    "prop": {
+     "items": [
+      "🟠",
+      "🍊"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "Blue and yellow make...",
+    "prop": {
+     "items": [
+      "🔵",
+      "➕",
+      "🟡"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "Green! Like grass and frogs.",
+    "prop": {
+     "items": [
+      "🟢",
+      "🐸"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "Red and blue make...",
+    "prop": {
+     "items": [
+      "🔴",
+      "➕",
+      "🔵"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "Purple! Just like me, says Momo!",
+    "prop": {
+     "items": [
+      "🟣",
+      "@momo"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "Hoo hoo! Try it with your paints!",
+    "prop": {
+     "items": [
+      "🖌️",
+      "🌈"
+     ]
+    }
+   }
+  ],
+  "end": "Colour champion!",
+  "yt_title": "Mix two colours, get a new one! | Bolt & Momo Colour Magic #shorts",
+  "description": "Colour mixing for kids with Bolt and Momo! Red and yellow make orange, blue and yellow make green, red and blue make purple. Guess before the timer ends!",
+  "tags": [
+   "colours for kids",
+   "colour mixing",
+   "learn colors",
+   "kids quiz",
+   "cartoon for kids",
+   "Bolt and Momo",
+   "preschool learning"
+  ]
+ },
+ {
+  "id": "kids-colors-1-mix-colors-hi",
+  "title": "दो रंग मिलाओ, नया रंग पाओ!",
+  "series": "रंगों का जादू",
+  "scene": "park",
+  "seed": 12,
+  "beats": [
+   {
+    "who": "bolt",
+    "say": "चलो जादू की तरह रंग मिलाते हैं!",
+    "prop": {
+     "items": [
+      "🎨"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "लाल और पीला मिलकर बनता है...",
+    "prop": {
+     "items": [
+      "🔴",
+      "➕",
+      "🟡"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "नारंगी! एक रसीले संतरे जैसा।",
+    "prop": {
+     "items": [
+      "🟠",
+      "🍊"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "नीला और पीला मिलकर बनता है...",
+    "prop": {
+     "items": [
+      "🔵",
+      "➕",
+      "🟡"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "हरा! घास और मेंढक जैसा।",
+    "prop": {
+     "items": [
+      "🟢",
+      "🐸"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "लाल और नीला मिलकर बनता है...",
+    "prop": {
+     "items": [
+      "🔴",
+      "➕",
+      "🔵"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "बैंगनी! बिल्कुल मेरे जैसा, मोमो कहती है!",
+    "prop": {
+     "items": [
+      "🟣",
+      "@momo"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "हू हू! अपने रंगों से कोशिश करो!",
+    "prop": {
+     "items": [
+      "🖌️",
+      "🌈"
+     ]
+    }
+   }
+  ],
+  "end": "रंगों के चैंपियन!",
+  "yt_title": "दो रंग मिलाओ, नया रंग पाओ! | बोल्ट और मोमो #shorts",
+  "description": "बोल्ट और मोमो के साथ रंग मिलाना सीखो! लाल और पीला से नारंगी, नीला और पीला से हरा, लाल और नीला से बैंगनी।",
+  "tags": [
+   "रंग सीखो",
+   "colours in hindi",
+   "बच्चों के लिए कार्टून",
+   "हिंदी कार्टून",
+   "kids quiz hindi",
+   "Bolt and Momo",
+   "बच्चों की पढ़ाई"
+  ],
+  "lang": "hi"
  },
  {
   "id": "kids-ai-2-how-ai-learns",
@@ -200,7 +656,218 @@
    }
   ],
   "series": "AI for Kids",
-  "end": "AI for Kids!"
+  "end": "AI for Kids!",
+  "scene": "park",
+  "yt_title": "How does AI learn? | Bolt & Momo AI for Kids #shorts",
+  "description": "How does AI learn? Bolt and Momo show how AI practises with apples and bananas, makes mistakes and gets better, just like kids do!",
+  "tags": [
+   "AI for kids",
+   "what is AI",
+   "artificial intelligence for kids",
+   "kids learning",
+   "cartoon for kids",
+   "Bolt and Momo",
+   "educational videos"
+  ]
+ },
+ {
+  "id": "kids-count-1-count-fruits",
+  "title": "Can you count the fruits?",
+  "series": "Count With Us",
+  "scene": "park",
+  "seed": 13,
+  "beats": [
+   {
+    "who": "momo",
+    "say": "Let's count together! Ready?",
+    "prop": {
+     "items": [
+      "🔢"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "How many apples can you see?",
+    "prop": {
+     "items": [
+      "🍎",
+      "🍎",
+      "🍎"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "One, two, three! Three apples!",
+    "prop": {
+     "items": [
+      "🍎",
+      "🍎",
+      "🍎"
+     ],
+     "labels": [
+      "1",
+      "2",
+      "3"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "Now, how many bananas?",
+    "prop": {
+     "items": [
+      "🍌",
+      "🍌",
+      "🍌",
+      "🍌"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "One, two, three, four! Four bananas!",
+    "prop": {
+     "items": [
+      "🍌",
+      "🍌",
+      "🍌",
+      "🍌"
+     ],
+     "labels": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "Three plus four is seven fruits. Yum!",
+    "prop": {
+     "items": [
+      "7️⃣",
+      "😋"
+     ]
+    }
+   }
+  ],
+  "end": "Super counter!",
+  "yt_title": "Can you count the fruits? | Bolt & Momo Count With Us #shorts",
+  "description": "Count the fruits with Bolt and Momo! Count apples and bananas with a countdown timer. Easy counting practice for preschool and kindergarten kids.",
+  "tags": [
+   "counting for kids",
+   "learn numbers",
+   "count to 10",
+   "kids quiz",
+   "cartoon for kids",
+   "Bolt and Momo",
+   "math for kids"
+  ]
+ },
+ {
+  "id": "kids-count-1-count-fruits-hi",
+  "title": "फल गिन सकते हो?",
+  "series": "चलो गिनें",
+  "scene": "park",
+  "seed": 13,
+  "beats": [
+   {
+    "who": "momo",
+    "say": "चलो साथ में गिनते हैं! तैयार?",
+    "prop": {
+     "items": [
+      "🔢"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "तुम्हें कितने सेब दिख रहे हैं?",
+    "prop": {
+     "items": [
+      "🍎",
+      "🍎",
+      "🍎"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "एक, दो, तीन! तीन सेब!",
+    "prop": {
+     "items": [
+      "🍎",
+      "🍎",
+      "🍎"
+     ],
+     "labels": [
+      "१",
+      "२",
+      "३"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "अब बताओ, कितने केले?",
+    "prop": {
+     "items": [
+      "🍌",
+      "🍌",
+      "🍌",
+      "🍌"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "एक, दो, तीन, चार! चार केले!",
+    "prop": {
+     "items": [
+      "🍌",
+      "🍌",
+      "🍌",
+      "🍌"
+     ],
+     "labels": [
+      "१",
+      "२",
+      "३",
+      "४"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "तीन और चार, सात फल। मज़ेदार!",
+    "prop": {
+     "items": [
+      "7️⃣",
+      "😋"
+     ]
+    }
+   }
+  ],
+  "end": "सुपर गिनती!",
+  "yt_title": "फल गिन सकते हो? | बोल्ट और मोमो #shorts",
+  "description": "बोल्ट और मोमो के साथ फल गिनो! सेब और केले गिनना सीखो। छोटे बच्चों के लिए आसान गिनती।",
+  "tags": [
+   "गिनती सीखो",
+   "counting in hindi",
+   "बच्चों के लिए कार्टून",
+   "हिंदी कार्टून",
+   "kids quiz hindi",
+   "Bolt and Momo",
+   "बच्चों की पढ़ाई"
+  ],
+  "lang": "hi"
  },
  {
   "id": "kids-ai-3-is-ai-always-right",
@@ -292,7 +959,232 @@
    }
   ],
   "series": "AI for Kids",
-  "end": "AI for Kids!"
+  "end": "AI for Kids!",
+  "scene": "park",
+  "yt_title": "Is AI always right? | Bolt & Momo AI for Kids #shorts",
+  "description": "Is AI always right? Nope! Bolt and Momo explain why we double-check what AI says and ask a grown-up when we're not sure.",
+  "tags": [
+   "AI for kids",
+   "what is AI",
+   "artificial intelligence for kids",
+   "kids learning",
+   "cartoon for kids",
+   "Bolt and Momo",
+   "educational videos"
+  ]
+ },
+ {
+  "id": "kids-odd-1-odd-one-out",
+  "title": "Find the odd one out!",
+  "series": "Brain Games",
+  "scene": "park",
+  "seed": 14,
+  "beats": [
+   {
+    "who": "bolt",
+    "say": "One of these doesn't belong. Can you find it?",
+    "prop": {
+     "items": [
+      "🍎",
+      "🍌",
+      "🚗",
+      "🍇"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "The car! The others are fruits.",
+    "prop": {
+     "items": [
+      "🚗"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "Try this one!",
+    "prop": {
+     "items": [
+      "🐶",
+      "🐱",
+      "🐰",
+      "⚽"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "The ball! The others are animals.",
+    "prop": {
+     "items": [
+      "⚽"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "Last one, it's tricky!",
+    "prop": {
+     "items": [
+      "⭐",
+      "🌙",
+      "☀️",
+      "🍕"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "The pizza! The others are in the sky.",
+    "prop": {
+     "items": [
+      "🍕"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "You have a super brain!",
+    "prop": {
+     "items": [
+      "🧠",
+      "🏆"
+     ]
+    }
+   }
+  ],
+  "end": "Puzzle master!",
+  "yt_title": "Find the odd one out! | Bolt & Momo Brain Games #shorts",
+  "description": "Find the odd one out with Bolt and Momo! A fun brain game puzzle for kids: spot the picture that doesn't belong before the timer runs out.",
+  "tags": [
+   "odd one out",
+   "brain games for kids",
+   "puzzles for kids",
+   "kids quiz",
+   "cartoon for kids",
+   "Bolt and Momo",
+   "logic for kids"
+  ]
+ },
+ {
+  "id": "kids-odd-1-odd-one-out-hi",
+  "title": "अलग वाला ढूंढो!",
+  "series": "दिमागी खेल",
+  "scene": "park",
+  "seed": 14,
+  "beats": [
+   {
+    "who": "bolt",
+    "say": "इनमें से एक अलग है। ढूंढ सकते हो?",
+    "prop": {
+     "items": [
+      "🍎",
+      "🍌",
+      "🚗",
+      "🍇"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "गाड़ी! बाकी सब फल हैं।",
+    "prop": {
+     "items": [
+      "🚗"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "यह वाला देखो!",
+    "prop": {
+     "items": [
+      "🐶",
+      "🐱",
+      "🐰",
+      "⚽"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "गेंद! बाकी सब जानवर हैं।",
+    "prop": {
+     "items": [
+      "⚽"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "आख़िरी वाला, थोड़ा मुश्किल है!",
+    "prop": {
+     "items": [
+      "⭐",
+      "🌙",
+      "☀️",
+      "🍕"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "पिज़्ज़ा! बाकी सब आसमान में होते हैं।",
+    "prop": {
+     "items": [
+      "🍕"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "तुम्हारा दिमाग़ सुपर है!",
+    "prop": {
+     "items": [
+      "🧠",
+      "🏆"
+     ]
+    }
+   }
+  ],
+  "end": "पहेली के उस्ताद!",
+  "yt_title": "अलग वाला ढूंढो! | बोल्ट और मोमो #shorts",
+  "description": "बोल्ट और मोमो के साथ अलग वाला ढूंढो! बच्चों के लिए मज़ेदार दिमागी पहेली।",
+  "tags": [
+   "दिमागी खेल",
+   "पहेलियाँ",
+   "odd one out hindi",
+   "बच्चों के लिए कार्टून",
+   "हिंदी कार्टून",
+   "Bolt and Momo",
+   "बच्चों की पढ़ाई"
+  ],
+  "lang": "hi"
  },
  {
   "id": "kids-maths-1-times-9-trick",
@@ -390,7 +1282,200 @@
     },
     "dur": 3.0
    }
+  ],
+  "scene": "park",
+  "yt_title": "The 9 times table trick! | Bolt & Momo Maths Magic #shorts",
+  "description": "Learn the 9 times table with your fingers! Bolt and Momo show a magic maths trick that kids love.",
+  "tags": [
+   "maths for kids",
+   "times tables",
+   "9 times table trick",
+   "kids learning",
+   "cartoon for kids",
+   "Bolt and Momo",
+   "educational videos"
   ]
+ },
+ {
+  "id": "kids-dino-1-dino-facts",
+  "title": "3 dinosaur facts!",
+  "series": "Dino Facts",
+  "scene": "park",
+  "seed": 15,
+  "beats": [
+   {
+    "who": "momo",
+    "say": "Bolt, tell me about dinosaurs!",
+    "prop": {
+     "items": [
+      "🦖"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "Fact one. Some dinosaurs were as long as three buses!",
+    "prop": {
+     "items": [
+      "🦕",
+      "🚌",
+      "🚌",
+      "🚌"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "Wow! That's enormous!",
+    "prop": {
+     "items": [
+      "😮"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "Fact two. Birds are related to dinosaurs.",
+    "prop": {
+     "items": [
+      "🦖",
+      "🐦"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "Hoo! So I'm a tiny dinosaur cousin?",
+    "prop": {
+     "items": [
+      "@momo",
+      "🦖"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "Fact three. T. rex had teeth as big as bananas!",
+    "prop": {
+     "items": [
+      "🦷",
+      "🍌"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "Which fact was your favourite?",
+    "prop": {
+     "items": [
+      "⭐"
+     ]
+    }
+   }
+  ],
+  "end": "Dino expert!",
+  "yt_title": "3 dinosaur facts! | Bolt & Momo Dino Facts #shorts",
+  "description": "Dinosaur facts for kids with Bolt and Momo! Giant dinosaurs as long as buses, birds that are dino cousins and T. rex teeth as big as bananas.",
+  "tags": [
+   "dinosaurs for kids",
+   "dinosaur facts",
+   "T rex",
+   "science for kids",
+   "cartoon for kids",
+   "Bolt and Momo",
+   "fun facts for kids"
+  ]
+ },
+ {
+  "id": "kids-dino-1-dino-facts-hi",
+  "title": "डायनासोर की तीन मज़ेदार बातें!",
+  "series": "डायनो फ़ैक्ट्स",
+  "scene": "park",
+  "seed": 15,
+  "beats": [
+   {
+    "who": "momo",
+    "say": "बोल्ट, मुझे डायनासोर के बारे में बताओ!",
+    "prop": {
+     "items": [
+      "🦖"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "पहली बात। कुछ डायनासोर तीन बसों जितने लंबे थे!",
+    "prop": {
+     "items": [
+      "🦕",
+      "🚌",
+      "🚌",
+      "🚌"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "वाह! कितने बड़े!",
+    "prop": {
+     "items": [
+      "😮"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "दूसरी बात। पक्षी डायनासोर के रिश्तेदार हैं।",
+    "prop": {
+     "items": [
+      "🦖",
+      "🐦"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "हू! तो मैं डायनासोर की छोटी सी कज़िन हूँ?",
+    "prop": {
+     "items": [
+      "@momo",
+      "🦖"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "तीसरी बात। टी रेक्स के दाँत केले जितने बड़े थे!",
+    "prop": {
+     "items": [
+      "🦷",
+      "🍌"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "तुम्हें कौन सी बात सबसे अच्छी लगी?",
+    "prop": {
+     "items": [
+      "⭐"
+     ]
+    }
+   }
+  ],
+  "end": "डायनो एक्सपर्ट!",
+  "yt_title": "डायनासोर की तीन मज़ेदार बातें! | बोल्ट और मोमो #shorts",
+  "description": "बोल्ट और मोमो के साथ डायनासोर की मज़ेदार बातें! बसों जितने लंबे डायनासोर, पक्षी उनके रिश्तेदार और टी रेक्स के बड़े दाँत।",
+  "tags": [
+   "डायनासोर",
+   "dinosaur in hindi",
+   "बच्चों के लिए कार्टून",
+   "हिंदी कार्टून",
+   "fun facts hindi",
+   "Bolt and Momo",
+   "बच्चों की पढ़ाई"
+  ],
+  "lang": "hi"
  },
  {
   "id": "kids-science-1-why-sky-blue",
@@ -475,7 +1560,241 @@
     },
     "dur": 3.0
    }
+  ],
+  "scene": "park",
+  "yt_title": "Why is the sky blue? | Bolt & Momo Science Time #shorts",
+  "description": "Why is the sky blue? And why are sunsets orange? Bolt and Momo explain the science of sunlight for kids.",
+  "tags": [
+   "science for kids",
+   "why is the sky blue",
+   "kids learning",
+   "cartoon for kids",
+   "Bolt and Momo",
+   "educational videos"
   ]
+ },
+ {
+  "id": "kids-space-2-planets-quiz",
+  "title": "Which planet is the biggest?",
+  "series": "Space Explorers",
+  "scene": "space",
+  "seed": 16,
+  "beats": [
+   {
+    "who": "bolt",
+    "say": "Space quiz time! Which planet is the biggest?",
+    "prop": {
+     "items": [
+      "🪐",
+      "🌍",
+      "🔴"
+     ],
+     "labels": [
+      "?",
+      "?",
+      "?"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "Jupiter! More than a thousand Earths could fit inside.",
+    "prop": {
+     "items": [
+      "🪐"
+     ],
+     "labels": [
+      "Jupiter"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "Which planet do we live on?",
+    "prop": {
+     "items": [
+      "🌍"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "Earth! Our home planet.",
+    "prop": {
+     "items": [
+      "🌍",
+      "🏠"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "Which one is called the red planet?",
+    "prop": {
+     "items": [
+      "🔴"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "Mars! It's covered in red dust.",
+    "prop": {
+     "items": [
+      "🔴"
+     ],
+     "labels": [
+      "Mars"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "Three for three, space explorer!",
+    "prop": {
+     "items": [
+      "🚀",
+      "⭐"
+     ]
+    }
+   }
+  ],
+  "end": "Space explorer!",
+  "yt_title": "Which planet is the biggest? | Bolt & Momo Space Explorers #shorts",
+  "description": "Planet quiz for kids with Bolt and Momo! Which planet is the biggest? Which is the red planet? Fun solar system questions with a countdown.",
+  "tags": [
+   "planets for kids",
+   "solar system for kids",
+   "space quiz",
+   "kids quiz",
+   "cartoon for kids",
+   "Bolt and Momo",
+   "science for kids"
+  ]
+ },
+ {
+  "id": "kids-space-2-planets-quiz-hi",
+  "title": "सबसे बड़ा ग्रह कौन सा है?",
+  "series": "अंतरिक्ष यात्री",
+  "scene": "space",
+  "seed": 16,
+  "beats": [
+   {
+    "who": "bolt",
+    "say": "अंतरिक्ष क्विज़! सबसे बड़ा ग्रह कौन सा है?",
+    "prop": {
+     "items": [
+      "🪐",
+      "🌍",
+      "🔴"
+     ],
+     "labels": [
+      "?",
+      "?",
+      "?"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "बृहस्पति! इसमें हज़ार से ज़्यादा पृथ्वी समा सकती हैं।",
+    "prop": {
+     "items": [
+      "🪐"
+     ],
+     "labels": [
+      "बृहस्पति"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "हम किस ग्रह पर रहते हैं?",
+    "prop": {
+     "items": [
+      "🌍"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "पृथ्वी! हमारा घर।",
+    "prop": {
+     "items": [
+      "🌍",
+      "🏠"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "किसे लाल ग्रह कहते हैं?",
+    "prop": {
+     "items": [
+      "🔴"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "मंगल! इस पर लाल धूल है।",
+    "prop": {
+     "items": [
+      "🔴"
+     ],
+     "labels": [
+      "मंगल"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "तीनों सही, अंतरिक्ष यात्री!",
+    "prop": {
+     "items": [
+      "🚀",
+      "⭐"
+     ]
+    }
+   }
+  ],
+  "end": "अंतरिक्ष यात्री!",
+  "yt_title": "सबसे बड़ा ग्रह कौन सा है? | बोल्ट और मोमो #shorts",
+  "description": "बोल्ट और मोमो के साथ ग्रहों का क्विज़! सबसे बड़ा ग्रह कौन सा है? लाल ग्रह कौन सा है?",
+  "tags": [
+   "ग्रह",
+   "solar system in hindi",
+   "अंतरिक्ष",
+   "बच्चों के लिए कार्टून",
+   "हिंदी कार्टून",
+   "Bolt and Momo",
+   "बच्चों की पढ़ाई"
+  ],
+  "lang": "hi"
  },
  {
   "id": "kids-english-1-new-words",
@@ -556,7 +1875,233 @@
     },
     "dur": 3.4
    }
+  ],
+  "scene": "park",
+  "yt_title": "3 big words for little kids | Bolt & Momo Word Power #shorts",
+  "description": "Learn 3 big English words with Bolt and Momo: enormous, tiny and delicious! Fun vocabulary for kids.",
+  "tags": [
+   "English for kids",
+   "vocabulary for kids",
+   "kids learning",
+   "cartoon for kids",
+   "Bolt and Momo",
+   "educational videos"
   ]
+ },
+ {
+  "id": "kids-ocean-1-sea-animals",
+  "title": "Guess the sea animal!",
+  "series": "Ocean Friends",
+  "scene": "ocean",
+  "seed": 17,
+  "beats": [
+   {
+    "who": "momo",
+    "say": "We're under the sea! Let's guess the animals.",
+    "prop": {
+     "items": [
+      "🌊",
+      "🫧"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "I have eight arms. Who am I?",
+    "prop": {
+     "items": [
+      "❓"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "An octopus!",
+    "prop": {
+     "items": [
+      "🐙"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "I'm the biggest animal in the whole world. Who am I?",
+    "prop": {
+     "items": [
+      "❓"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "The blue whale!",
+    "prop": {
+     "items": [
+      "🐋"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "I carry my house on my back in the sea.",
+    "prop": {
+     "items": [
+      "❓"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "A sea turtle!",
+    "prop": {
+     "items": [
+      "🐢"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "Blub blub! Great guessing!",
+    "prop": {
+     "items": [
+      "🫧",
+      "🏆"
+     ]
+    }
+   }
+  ],
+  "end": "Ocean explorer!",
+  "yt_title": "Guess the sea animal! | Bolt & Momo Ocean Friends #shorts",
+  "description": "Guess the sea animal with Bolt and Momo! Octopus, blue whale and sea turtle riddles for kids with a countdown timer. Fun ocean animals quiz.",
+  "tags": [
+   "sea animals for kids",
+   "ocean animals",
+   "animal riddles",
+   "kids quiz",
+   "cartoon for kids",
+   "Bolt and Momo",
+   "preschool learning"
+  ]
+ },
+ {
+  "id": "kids-ocean-1-sea-animals-hi",
+  "title": "समुद्री जानवर पहचानो!",
+  "series": "समुद्र के दोस्त",
+  "scene": "ocean",
+  "seed": 17,
+  "beats": [
+   {
+    "who": "momo",
+    "say": "हम समुद्र के अंदर हैं! चलो जानवर पहचानते हैं।",
+    "prop": {
+     "items": [
+      "🌊",
+      "🫧"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "मेरी आठ भुजाएँ हैं। मैं कौन हूँ?",
+    "prop": {
+     "items": [
+      "❓"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "ऑक्टोपस!",
+    "prop": {
+     "items": [
+      "🐙"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "मैं पूरी दुनिया का सबसे बड़ा जानवर हूँ। मैं कौन हूँ?",
+    "prop": {
+     "items": [
+      "❓"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "ब्लू व्हेल!",
+    "prop": {
+     "items": [
+      "🐋"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "मैं अपना घर पीठ पर लेकर चलता हूँ।",
+    "prop": {
+     "items": [
+      "❓"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "समुद्री कछुआ!",
+    "prop": {
+     "items": [
+      "🐢"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "ब्लब ब्लब! बहुत बढ़िया!",
+    "prop": {
+     "items": [
+      "🫧",
+      "🏆"
+     ]
+    }
+   }
+  ],
+  "end": "समुद्र के खोजी!",
+  "yt_title": "समुद्री जानवर पहचानो! | बोल्ट और मोमो #shorts",
+  "description": "बोल्ट और मोमो के साथ समुद्री जानवर पहचानो! ऑक्टोपस, ब्लू व्हेल और कछुए की पहेलियाँ।",
+  "tags": [
+   "समुद्री जानवर",
+   "sea animals in hindi",
+   "पहेलियाँ",
+   "बच्चों के लिए कार्टून",
+   "हिंदी कार्टून",
+   "Bolt and Momo",
+   "बच्चों की पढ़ाई"
+  ],
+  "lang": "hi"
  },
  {
   "id": "kids-habits-1-brush-teeth",
@@ -639,7 +2184,245 @@
     },
     "dur": 3.0
    }
+  ],
+  "scene": "park",
+  "yt_title": "Why do we brush our teeth? | Bolt & Momo Good Habits #shorts",
+  "description": "Why do we brush our teeth? Bolt and Momo explain germs, cavities and brushing twice a day for two minutes.",
+  "tags": [
+   "good habits for kids",
+   "brushing teeth",
+   "kids learning",
+   "cartoon for kids",
+   "Bolt and Momo",
+   "educational videos"
   ]
+ },
+ {
+  "id": "kids-shapes-1-shapes-around",
+  "title": "Shapes all around us!",
+  "series": "Shape Hunt",
+  "scene": "park",
+  "seed": 18,
+  "beats": [
+   {
+    "who": "bolt",
+    "say": "Shapes are everywhere! Let's find them.",
+    "prop": {
+     "items": [
+      "🔺",
+      "🟦",
+      "⚪"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "What shape is a pizza slice?",
+    "prop": {
+     "items": [
+      "🍕"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "A triangle! It has three sides.",
+    "prop": {
+     "items": [
+      "🍕",
+      "🔺"
+     ],
+     "marks": [
+      "",
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "What shape is a clock?",
+    "prop": {
+     "items": [
+      "🕒"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "A circle! Round and round.",
+    "prop": {
+     "items": [
+      "🕒",
+      "⚪"
+     ],
+     "marks": [
+      "",
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "What shape is a window?",
+    "prop": {
+     "items": [
+      "🪟"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "A square! Four equal sides.",
+    "prop": {
+     "items": [
+      "🪟",
+      "🟦"
+     ],
+     "marks": [
+      "",
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "Find a shape in your room!",
+    "prop": {
+     "items": [
+      "🔍"
+     ]
+    }
+   }
+  ],
+  "end": "Shape spotter!",
+  "yt_title": "Shapes all around us! | Bolt & Momo Shape Hunt #shorts",
+  "description": "Learn shapes with Bolt and Momo! Triangle, circle and square: find the shapes in everyday things like pizza, clocks and windows.",
+  "tags": [
+   "shapes for kids",
+   "learn shapes",
+   "triangle circle square",
+   "kids quiz",
+   "cartoon for kids",
+   "Bolt and Momo",
+   "preschool learning"
+  ]
+ },
+ {
+  "id": "kids-shapes-1-shapes-around-hi",
+  "title": "हमारे चारों ओर आकार!",
+  "series": "आकार खोजो",
+  "scene": "park",
+  "seed": 18,
+  "beats": [
+   {
+    "who": "bolt",
+    "say": "आकार हर जगह हैं! चलो ढूंढते हैं।",
+    "prop": {
+     "items": [
+      "🔺",
+      "🟦",
+      "⚪"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "पिज़्ज़ा के टुकड़े का आकार क्या है?",
+    "prop": {
+     "items": [
+      "🍕"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "त्रिकोण! इसकी तीन भुजाएँ हैं।",
+    "prop": {
+     "items": [
+      "🍕",
+      "🔺"
+     ],
+     "marks": [
+      "",
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "घड़ी का आकार क्या है?",
+    "prop": {
+     "items": [
+      "🕒"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "गोला! गोल गोल।",
+    "prop": {
+     "items": [
+      "🕒",
+      "⚪"
+     ],
+     "marks": [
+      "",
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "खिड़की का आकार क्या है?",
+    "prop": {
+     "items": [
+      "🪟"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "वर्ग! चार बराबर भुजाएँ।",
+    "prop": {
+     "items": [
+      "🪟",
+      "🟦"
+     ],
+     "marks": [
+      "",
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "अपने कमरे में कोई आकार ढूंढो!",
+    "prop": {
+     "items": [
+      "🔍"
+     ]
+    }
+   }
+  ],
+  "end": "आकार के जासूस!",
+  "yt_title": "हमारे चारों ओर आकार! | बोल्ट और मोमो #shorts",
+  "description": "बोल्ट और मोमो के साथ आकार सीखो! त्रिकोण, गोला और वर्ग।",
+  "tags": [
+   "आकार सीखो",
+   "shapes in hindi",
+   "बच्चों के लिए कार्टून",
+   "हिंदी कार्टून",
+   "kids quiz hindi",
+   "Bolt and Momo",
+   "बच्चों की पढ़ाई"
+  ],
+  "lang": "hi"
  },
  {
   "id": "kids-space-1-sun-star",
@@ -726,7 +2509,215 @@
     },
     "dur": 3.0
    }
+  ],
+  "scene": "space",
+  "yt_title": "Is the Sun a star? | Bolt & Momo Space Explorers #shorts",
+  "description": "Is the Sun a star? Bolt and Momo explore space facts for kids: about a million Earths could fit inside the Sun!",
+  "tags": [
+   "space for kids",
+   "solar system for kids",
+   "kids learning",
+   "cartoon for kids",
+   "Bolt and Momo",
+   "educational videos"
   ]
+ },
+ {
+  "id": "kids-feelings-1-name-feelings",
+  "title": "How do you feel today?",
+  "series": "Big Feelings",
+  "scene": "park",
+  "seed": 19,
+  "beats": [
+   {
+    "who": "momo",
+    "say": "Bolt, everyone has feelings. Even robots!",
+    "prop": {
+     "items": [
+      "❤️"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "When I get a hug, I feel happy.",
+    "prop": {
+     "items": [
+      "😊"
+     ],
+     "labels": [
+      "happy"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "When my toy breaks, I feel sad.",
+    "prop": {
+     "items": [
+      "😢"
+     ],
+     "labels": [
+      "sad"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "Sad is okay. A hug helps!",
+    "prop": {
+     "items": [
+      "🤗"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "When I'm angry, I take three deep breaths.",
+    "prop": {
+     "items": [
+      "😠",
+      "🌬️"
+     ],
+     "labels": [
+      "angry",
+      "breathe"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "Let's breathe together. In... and out.",
+    "prop": {
+     "items": [
+      "🌬️"
+     ]
+    },
+    "dur": 4.5
+   },
+   {
+    "who": "momo",
+    "say": "How do you feel today?",
+    "prop": {
+     "items": [
+      "😊",
+      "😢",
+      "😠"
+     ]
+    }
+   }
+  ],
+  "end": "All feelings are okay!",
+  "yt_title": "How do you feel today? | Bolt & Momo Big Feelings #shorts",
+  "description": "Feelings for kids with Bolt and Momo: happy, sad and angry. Learn to name your feelings and take deep breaths to calm down.",
+  "tags": [
+   "feelings for kids",
+   "emotions for kids",
+   "social emotional learning",
+   "calm down",
+   "cartoon for kids",
+   "Bolt and Momo",
+   "preschool learning"
+  ]
+ },
+ {
+  "id": "kids-feelings-1-name-feelings-hi",
+  "title": "आज तुम कैसा महसूस कर रहे हो?",
+  "series": "बड़ी भावनाएँ",
+  "scene": "park",
+  "seed": 19,
+  "beats": [
+   {
+    "who": "momo",
+    "say": "बोल्ट, सबकी भावनाएँ होती हैं। रोबोट की भी!",
+    "prop": {
+     "items": [
+      "❤️"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "जब कोई मुझे गले लगाता है, मैं खुश होता हूँ।",
+    "prop": {
+     "items": [
+      "😊"
+     ],
+     "labels": [
+      "खुश"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "जब मेरा खिलौना टूटता है, मैं दुखी होती हूँ।",
+    "prop": {
+     "items": [
+      "😢"
+     ],
+     "labels": [
+      "दुखी"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "दुखी होना ठीक है। गले लगना मदद करता है!",
+    "prop": {
+     "items": [
+      "🤗"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "जब मुझे गुस्सा आता है, मैं तीन गहरी साँसें लेती हूँ।",
+    "prop": {
+     "items": [
+      "😠",
+      "🌬️"
+     ],
+     "labels": [
+      "गुस्सा",
+      "साँस"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "चलो साथ में साँस लें। अंदर... और बाहर।",
+    "prop": {
+     "items": [
+      "🌬️"
+     ]
+    },
+    "dur": 4.5
+   },
+   {
+    "who": "momo",
+    "say": "आज तुम कैसा महसूस कर रहे हो?",
+    "prop": {
+     "items": [
+      "😊",
+      "😢",
+      "😠"
+     ]
+    }
+   }
+  ],
+  "end": "हर भावना ठीक है!",
+  "yt_title": "आज तुम कैसा महसूस कर रहे हो? | बोल्ट और मोमो #shorts",
+  "description": "बोल्ट और मोमो के साथ भावनाएँ समझो: खुश, दुखी और गुस्सा। शांत होने के लिए गहरी साँस लेना सीखो।",
+  "tags": [
+   "भावनाएँ",
+   "feelings in hindi",
+   "बच्चों के लिए कार्टून",
+   "हिंदी कार्टून",
+   "अच्छी आदतें",
+   "Bolt and Momo",
+   "बच्चों की पढ़ाई"
+  ],
+  "lang": "hi"
  },
  {
   "id": "kids-animals-1-owl-facts",
@@ -799,7 +2790,241 @@
     },
     "dur": 3.4
    }
+  ],
+  "scene": "night",
+  "yt_title": "3 cool owl facts! | Bolt & Momo Animal Facts #shorts",
+  "description": "3 cool owl facts with Momo the owl: spinning heads, big night-time eyes and super quiet flying!",
+  "tags": [
+   "animal facts for kids",
+   "owl facts",
+   "kids learning",
+   "cartoon for kids",
+   "Bolt and Momo",
+   "educational videos"
   ]
+ },
+ {
+  "id": "kids-opposites-1-big-small",
+  "title": "Opposites game!",
+  "series": "Word Power",
+  "scene": "park",
+  "seed": 20,
+  "beats": [
+   {
+    "who": "bolt",
+    "say": "Let's play opposites! I say a word, you say the opposite.",
+    "prop": {
+     "items": [
+      "↔️"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "Big!",
+    "prop": {
+     "items": [
+      "🐘"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "Small! Like a tiny mouse.",
+    "prop": {
+     "items": [
+      "🐘",
+      "🐭"
+     ],
+     "labels": [
+      "big",
+      "small"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "Hot!",
+    "prop": {
+     "items": [
+      "🔥"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "Cold! Like ice cream.",
+    "prop": {
+     "items": [
+      "🔥",
+      "🍦"
+     ],
+     "labels": [
+      "hot",
+      "cold"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "Day!",
+    "prop": {
+     "items": [
+      "☀️"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "Night! Time to sleep.",
+    "prop": {
+     "items": [
+      "☀️",
+      "🌙"
+     ],
+     "labels": [
+      "day",
+      "night"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "Hoo hoo! You're an opposites pro!",
+    "prop": {
+     "items": [
+      "🏆"
+     ]
+    }
+   }
+  ],
+  "end": "Opposites pro!",
+  "yt_title": "Opposites game! | Bolt & Momo Word Power #shorts",
+  "description": "Opposites for kids with Bolt and Momo! Big and small, hot and cold, day and night. Say the opposite before the timer ends.",
+  "tags": [
+   "opposites for kids",
+   "English for kids",
+   "vocabulary for kids",
+   "kids quiz",
+   "cartoon for kids",
+   "Bolt and Momo",
+   "preschool learning"
+  ]
+ },
+ {
+  "id": "kids-opposites-1-big-small-hi",
+  "title": "उल्टे शब्दों का खेल!",
+  "series": "शब्द शक्ति",
+  "scene": "park",
+  "seed": 20,
+  "beats": [
+   {
+    "who": "bolt",
+    "say": "चलो उल्टे शब्द खेलें! मैं एक शब्द बोलूँगा, तुम उसका उल्टा बोलना।",
+    "prop": {
+     "items": [
+      "↔️"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "बड़ा!",
+    "prop": {
+     "items": [
+      "🐘"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "छोटा! एक नन्हे चूहे जैसा।",
+    "prop": {
+     "items": [
+      "🐘",
+      "🐭"
+     ],
+     "labels": [
+      "बड़ा",
+      "छोटा"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "गरम!",
+    "prop": {
+     "items": [
+      "🔥"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "ठंडा! आइसक्रीम जैसा।",
+    "prop": {
+     "items": [
+      "🔥",
+      "🍦"
+     ],
+     "labels": [
+      "गरम",
+      "ठंडा"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "दिन!",
+    "prop": {
+     "items": [
+      "☀️"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "रात! सोने का समय।",
+    "prop": {
+     "items": [
+      "☀️",
+      "🌙"
+     ],
+     "labels": [
+      "दिन",
+      "रात"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "हू हू! तुम उल्टे शब्दों के उस्ताद हो!",
+    "prop": {
+     "items": [
+      "🏆"
+     ]
+    }
+   }
+  ],
+  "end": "उल्टे शब्दों के उस्ताद!",
+  "yt_title": "उल्टे शब्दों का खेल! | बोल्ट और मोमो #shorts",
+  "description": "बोल्ट और मोमो के साथ उल्टे शब्द सीखो! बड़ा छोटा, गरम ठंडा, दिन रात।",
+  "tags": [
+   "उल्टे शब्द",
+   "opposites in hindi",
+   "हिंदी सीखो",
+   "बच्चों के लिए कार्टून",
+   "हिंदी कार्टून",
+   "Bolt and Momo",
+   "बच्चों की पढ़ाई"
+  ],
+  "lang": "hi"
  },
  {
   "id": "kids-money-1-save-spend",
@@ -881,6 +3106,1477 @@
     },
     "dur": 3.4
    }
+  ],
+  "scene": "farm",
+  "yt_title": "Save or spend? | Bolt & Momo Money Smart #shorts",
+  "description": "Save or spend? Bolt and Momo teach kids a simple money habit: spend some, save some, and watch savings grow.",
+  "tags": [
+   "money for kids",
+   "saving money for kids",
+   "kids learning",
+   "cartoon for kids",
+   "Bolt and Momo",
+   "educational videos"
   ]
+ },
+ {
+  "id": "kids-night-1-why-moon-changes",
+  "title": "Why does the Moon change shape?",
+  "series": "Science Time",
+  "scene": "night",
+  "seed": 21,
+  "beats": [
+   {
+    "who": "momo",
+    "say": "Bolt, why is the Moon round some nights and thin on others?",
+    "prop": {
+     "items": [
+      "🌕",
+      "🌙"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "The Moon doesn't really change. Sunlight lights up one side.",
+    "prop": {
+     "items": [
+      "☀️",
+      "🌕"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "As the Moon goes around Earth, we see more or less of the bright side.",
+    "prop": {
+     "items": [
+      "🌑",
+      "🌓",
+      "🌕"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "So a full moon is when we see all the bright side?",
+    "prop": {
+     "items": [
+      "🌕"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "Yes! And a new moon is when we see none of it.",
+    "prop": {
+     "items": [
+      "🌑"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "Look at the Moon tonight. What shape is it?",
+    "prop": {
+     "items": [
+      "🔭"
+     ]
+    }
+   }
+  ],
+  "end": "Moon scientist!",
+  "yt_title": "Why does the Moon change shape? | Bolt & Momo Science Time #shorts",
+  "description": "Why does the Moon change shape? Bolt and Momo explain moon phases for kids: full moon, half moon and new moon.",
+  "tags": [
+   "moon phases for kids",
+   "science for kids",
+   "space for kids",
+   "why does the moon change",
+   "cartoon for kids",
+   "Bolt and Momo",
+   "fun facts for kids"
+  ]
+ },
+ {
+  "id": "kids-night-1-why-moon-changes-hi",
+  "title": "चाँद का आकार क्यों बदलता है?",
+  "series": "विज्ञान का समय",
+  "scene": "night",
+  "seed": 21,
+  "beats": [
+   {
+    "who": "momo",
+    "say": "बोल्ट, चाँद कभी गोल और कभी पतला क्यों दिखता है?",
+    "prop": {
+     "items": [
+      "🌕",
+      "🌙"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "चाँद सच में नहीं बदलता। सूरज की रोशनी उसके एक हिस्से पर पड़ती है।",
+    "prop": {
+     "items": [
+      "☀️",
+      "🌕"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "चाँद पृथ्वी के चारों ओर घूमता है, तो हमें चमकता हिस्सा कभी ज़्यादा, कभी कम दिखता है।",
+    "prop": {
+     "items": [
+      "🌑",
+      "🌓",
+      "🌕"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "तो पूरा चाँद तब होता है जब हमें पूरा चमकता हिस्सा दिखता है?",
+    "prop": {
+     "items": [
+      "🌕"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "हाँ! और अमावस पर हमें चमकता हिस्सा बिल्कुल नहीं दिखता।",
+    "prop": {
+     "items": [
+      "🌑"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "आज रात चाँद देखना। उसका आकार कैसा है?",
+    "prop": {
+     "items": [
+      "🔭"
+     ]
+    }
+   }
+  ],
+  "end": "चाँद वैज्ञानिक!",
+  "yt_title": "चाँद का आकार क्यों बदलता है? | बोल्ट और मोमो #shorts",
+  "description": "चाँद का आकार क्यों बदलता है? बोल्ट और मोमो बच्चों को पूर्णिमा, आधा चाँद और अमावस समझाते हैं।",
+  "tags": [
+   "चाँद",
+   "moon phases hindi",
+   "विज्ञान",
+   "बच्चों के लिए कार्टून",
+   "हिंदी कार्टून",
+   "Bolt and Momo",
+   "बच्चों की पढ़ाई"
+  ],
+  "lang": "hi"
+ },
+ {
+  "id": "kids-wyr-1-would-you-rather",
+  "title": "Would you rather?",
+  "series": "Fun Questions",
+  "scene": "park",
+  "seed": 22,
+  "beats": [
+   {
+    "who": "bolt",
+    "say": "Would you rather fly like a bird...",
+    "prop": {
+     "items": [
+      "🐦"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "...or swim like a fish?",
+    "prop": {
+     "items": [
+      "🐦",
+      "🐟"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "I'd fly! Beep boop, I'd see the whole city.",
+    "prop": {
+     "items": [
+      "🏙️"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "Would you rather eat ice cream for breakfast...",
+    "prop": {
+     "items": [
+      "🍦"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "...or pancakes for dinner?",
+    "prop": {
+     "items": [
+      "🍦",
+      "🥞"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "Pancakes for dinner, hoo hoo!",
+    "prop": {
+     "items": [
+      "🥞"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "What did you pick? Tell a grown-up!",
+    "prop": {
+     "items": [
+      "💬"
+     ]
+    }
+   }
+  ],
+  "end": "Great choices!",
+  "yt_title": "Would you rather? | Bolt & Momo Fun Questions #shorts",
+  "description": "Would you rather? Fun questions for kids with Bolt and Momo. Fly like a bird or swim like a fish? Ice cream for breakfast or pancakes for dinner?",
+  "tags": [
+   "would you rather for kids",
+   "fun questions for kids",
+   "kids games",
+   "kids quiz",
+   "cartoon for kids",
+   "Bolt and Momo",
+   "brain break"
+  ]
+ },
+ {
+  "id": "kids-wyr-1-would-you-rather-hi",
+  "title": "तुम क्या चुनोगे?",
+  "series": "मज़ेदार सवाल",
+  "scene": "park",
+  "seed": 22,
+  "beats": [
+   {
+    "who": "bolt",
+    "say": "तुम क्या चुनोगे, पक्षी की तरह उड़ना...",
+    "prop": {
+     "items": [
+      "🐦"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "...या मछली की तरह तैरना?",
+    "prop": {
+     "items": [
+      "🐦",
+      "🐟"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "मैं उड़ूँगा! बीप बूप, पूरा शहर देखूँगा।",
+    "prop": {
+     "items": [
+      "🏙️"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "तुम क्या चुनोगे, नाश्ते में आइसक्रीम...",
+    "prop": {
+     "items": [
+      "🍦"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "...या रात के खाने में पैनकेक?",
+    "prop": {
+     "items": [
+      "🍦",
+      "🥞"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "रात में पैनकेक, हू हू!",
+    "prop": {
+     "items": [
+      "🥞"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "तुमने क्या चुना? किसी बड़े को बताओ!",
+    "prop": {
+     "items": [
+      "💬"
+     ]
+    }
+   }
+  ],
+  "end": "बढ़िया चुनाव!",
+  "yt_title": "तुम क्या चुनोगे? | बोल्ट और मोमो #shorts",
+  "description": "बोल्ट और मोमो के साथ मज़ेदार सवाल! पक्षी की तरह उड़ना या मछली की तरह तैरना?",
+  "tags": [
+   "मज़ेदार सवाल",
+   "would you rather hindi",
+   "बच्चों के खेल",
+   "बच्चों के लिए कार्टून",
+   "हिंदी कार्टून",
+   "Bolt and Momo",
+   "बच्चों की पढ़ाई"
+  ],
+  "lang": "hi"
+ },
+ {
+  "id": "kids-abc-1-letter-a",
+  "title": "A is for...?",
+  "series": "ABC Fun",
+  "scene": "park",
+  "seed": 23,
+  "beats": [
+   {
+    "who": "momo",
+    "say": "Let's learn the letter A!",
+    "prop": {
+     "items": [
+      "🅰️"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "A says ah, like in apple!",
+    "prop": {
+     "items": [
+      "🍎"
+     ],
+     "labels": [
+      "apple"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "What else starts with A?",
+    "prop": {
+     "items": [
+      "❓"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "Ant! A tiny ant.",
+    "prop": {
+     "items": [
+      "🐜"
+     ],
+     "labels": [
+      "ant"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "And astronaut! Flying to space.",
+    "prop": {
+     "items": [
+      "🧑‍🚀"
+     ],
+     "labels": [
+      "astronaut"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "Apple, ant, astronaut. A, A, A!",
+    "prop": {
+     "items": [
+      "🍎",
+      "🐜",
+      "🧑‍🚀"
+     ]
+    }
+   }
+  ],
+  "end": "ABC star!",
+  "yt_title": "A is for...? | Bolt & Momo ABC Fun #shorts",
+  "description": "Learn the letter A with Bolt and Momo! A is for apple, ant and astronaut. Phonics for kids with fun pictures.",
+  "tags": [
+   "ABC for kids",
+   "phonics for kids",
+   "letter A",
+   "learn alphabet",
+   "cartoon for kids",
+   "Bolt and Momo",
+   "preschool learning"
+  ]
+ },
+ {
+  "id": "kids-habits-2-wash-hands",
+  "title": "How long should we wash our hands?",
+  "series": "Good Habits",
+  "scene": "park",
+  "seed": 24,
+  "beats": [
+   {
+    "who": "momo",
+    "say": "Bolt, how long should we wash our hands?",
+    "prop": {
+     "items": [
+      "🧼",
+      "🙌"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "Twenty seconds! As long as singing happy birthday twice.",
+    "prop": {
+     "items": [
+      "⏱️",
+      "🎂",
+      "🎂"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "Soap the front, the back and between the fingers.",
+    "prop": {
+     "items": [
+      "🧼",
+      "✋"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "Then rinse, and dry with a clean towel.",
+    "prop": {
+     "items": [
+      "🚰",
+      "🧻"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "When should we wash them?",
+    "prop": {
+     "items": [
+      "❓"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "Before eating and after using the toilet!",
+    "prop": {
+     "items": [
+      "🍽️",
+      "🚽"
+     ],
+     "marks": [
+      "✅",
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "Squeaky clean! Hoo hoo!",
+    "prop": {
+     "items": [
+      "✨"
+     ]
+    }
+   }
+  ],
+  "end": "Clean hands hero!",
+  "yt_title": "How long should we wash our hands? | Bolt & Momo Good Habits #shorts",
+  "description": "How long should kids wash their hands? Bolt and Momo show 20 second hand washing: soap, scrub, rinse and dry. A good habits cartoon for kids.",
+  "tags": [
+   "hand washing for kids",
+   "good habits for kids",
+   "healthy habits",
+   "hygiene for kids",
+   "cartoon for kids",
+   "Bolt and Momo",
+   "preschool learning"
+  ]
+ },
+ {
+  "id": "kids-habits-2-wash-hands-hi",
+  "title": "हाथ कितनी देर धोने चाहिए?",
+  "series": "अच्छी आदतें",
+  "scene": "park",
+  "seed": 24,
+  "beats": [
+   {
+    "who": "momo",
+    "say": "बोल्ट, हाथ कितनी देर धोने चाहिए?",
+    "prop": {
+     "items": [
+      "🧼",
+      "🙌"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "बीस सेकंड! जितनी देर में हैप्पी बर्थडे दो बार गाते हैं।",
+    "prop": {
+     "items": [
+      "⏱️",
+      "🎂",
+      "🎂"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "आगे, पीछे और उंगलियों के बीच साबुन लगाओ।",
+    "prop": {
+     "items": [
+      "🧼",
+      "✋"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "फिर पानी से धोओ और साफ़ तौलिये से पोंछो।",
+    "prop": {
+     "items": [
+      "🚰",
+      "🧻"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "हाथ कब धोने चाहिए?",
+    "prop": {
+     "items": [
+      "❓"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "खाने से पहले और टॉयलेट के बाद!",
+    "prop": {
+     "items": [
+      "🍽️",
+      "🚽"
+     ],
+     "marks": [
+      "✅",
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "एकदम साफ़! हू हू!",
+    "prop": {
+     "items": [
+      "✨"
+     ]
+    }
+   }
+  ],
+  "end": "साफ़ हाथ हीरो!",
+  "yt_title": "हाथ कितनी देर धोने चाहिए? | बोल्ट और मोमो #shorts",
+  "description": "बच्चों को हाथ कितनी देर धोने चाहिए? बोल्ट और मोमो बीस सेकंड में हाथ धोना सिखाते हैं।",
+  "tags": [
+   "हाथ धोना",
+   "अच्छी आदतें",
+   "hand washing hindi",
+   "बच्चों के लिए कार्टून",
+   "हिंदी कार्टून",
+   "Bolt and Momo",
+   "बच्चों की पढ़ाई"
+  ],
+  "lang": "hi"
+ },
+ {
+  "id": "kids-maths-2-add-doubles",
+  "title": "Double it! Quick maths",
+  "series": "Maths Magic",
+  "scene": "park",
+  "seed": 25,
+  "beats": [
+   {
+    "who": "bolt",
+    "say": "Doubles are easy! Two plus two?",
+    "prop": {
+     "items": [
+      "2️⃣",
+      "➕",
+      "2️⃣"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "Four!",
+    "prop": {
+     "items": [
+      "4️⃣"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "Five plus five?",
+    "prop": {
+     "items": [
+      "5️⃣",
+      "➕",
+      "5️⃣"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "Ten! Like all our fingers.",
+    "prop": {
+     "items": [
+      "🔟",
+      "🙌"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "Super hard one. Ten plus ten?",
+    "prop": {
+     "items": [
+      "🔟",
+      "➕",
+      "🔟"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "Twenty! I'm a maths owl!",
+    "prop": {
+     "items": [
+      "2️⃣",
+      "0️⃣"
+     ],
+     "marks": [
+      "",
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "Doubles are magic! Try three plus three.",
+    "prop": {
+     "items": [
+      "✨"
+     ]
+    }
+   }
+  ],
+  "end": "Maths magician!",
+  "yt_title": "Double it! Quick maths | Bolt & Momo Maths Magic #shorts",
+  "description": "Doubles maths for kids with Bolt and Momo! Two plus two, five plus five, ten plus ten. Quick addition practice with a countdown timer.",
+  "tags": [
+   "maths for kids",
+   "addition for kids",
+   "doubles",
+   "kids quiz",
+   "cartoon for kids",
+   "Bolt and Momo",
+   "math for kids"
+  ]
+ },
+ {
+  "id": "kids-maths-2-add-doubles-hi",
+  "title": "दुगुना करो! झटपट गणित",
+  "series": "गणित का जादू",
+  "scene": "park",
+  "seed": 25,
+  "beats": [
+   {
+    "who": "bolt",
+    "say": "दुगुना करना आसान है! दो और दो?",
+    "prop": {
+     "items": [
+      "2️⃣",
+      "➕",
+      "2️⃣"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "चार!",
+    "prop": {
+     "items": [
+      "4️⃣"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "पाँच और पाँच?",
+    "prop": {
+     "items": [
+      "5️⃣",
+      "➕",
+      "5️⃣"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "दस! हमारी सारी उंगलियों जितने।",
+    "prop": {
+     "items": [
+      "🔟",
+      "🙌"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "बहुत मुश्किल वाला। दस और दस?",
+    "prop": {
+     "items": [
+      "🔟",
+      "➕",
+      "🔟"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "बीस! मैं गणित वाली उल्लू हूँ!",
+    "prop": {
+     "items": [
+      "2️⃣",
+      "0️⃣"
+     ],
+     "marks": [
+      "",
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "दुगुना करना जादू है! तीन और तीन करके देखो।",
+    "prop": {
+     "items": [
+      "✨"
+     ]
+    }
+   }
+  ],
+  "end": "गणित के जादूगर!",
+  "yt_title": "दुगुना करो! झटपट गणित | बोल्ट और मोमो #shorts",
+  "description": "बोल्ट और मोमो के साथ झटपट गणित! दो और दो, पाँच और पाँच, दस और दस।",
+  "tags": [
+   "गणित",
+   "maths in hindi",
+   "जोड़ना सीखो",
+   "बच्चों के लिए कार्टून",
+   "हिंदी कार्टून",
+   "Bolt and Momo",
+   "बच्चों की पढ़ाई"
+  ],
+  "lang": "hi"
+ },
+ {
+  "id": "kids-animals-2-baby-names",
+  "title": "What's a baby cat called?",
+  "series": "Animal Facts",
+  "scene": "farm",
+  "seed": 26,
+  "beats": [
+   {
+    "who": "momo",
+    "say": "Baby animals have special names! Ready?",
+    "prop": {
+     "items": [
+      "🍼"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "What's a baby cat called?",
+    "prop": {
+     "items": [
+      "🐱"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "A kitten!",
+    "prop": {
+     "items": [
+      "🐱"
+     ],
+     "labels": [
+      "kitten"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "What's a baby dog called?",
+    "prop": {
+     "items": [
+      "🐶"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "A puppy!",
+    "prop": {
+     "items": [
+      "🐶"
+     ],
+     "labels": [
+      "puppy"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "What's a baby frog called?",
+    "prop": {
+     "items": [
+      "🐸"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "A tadpole! It lives in water.",
+    "prop": {
+     "items": [
+      "🐸"
+     ],
+     "labels": [
+      "tadpole"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "And a baby owl is an owlet. Like little Momo!",
+    "prop": {
+     "items": [
+      "@momo"
+     ],
+     "labels": [
+      "owlet"
+     ]
+    }
+   }
+  ],
+  "end": "Animal expert!",
+  "yt_title": "What's a baby cat called? | Bolt & Momo Animal Facts #shorts",
+  "description": "Baby animal names for kids with Bolt and Momo! Kitten, puppy, tadpole and owlet. Guess the baby animal names before the timer runs out.",
+  "tags": [
+   "baby animals",
+   "animal names for kids",
+   "animal facts for kids",
+   "kids quiz",
+   "cartoon for kids",
+   "Bolt and Momo",
+   "preschool learning"
+  ]
+ },
+ {
+  "id": "kids-animals-2-baby-names-hi",
+  "title": "बिल्ली के बच्चे को क्या कहते हैं?",
+  "series": "जानवरों की बातें",
+  "scene": "farm",
+  "seed": 26,
+  "beats": [
+   {
+    "who": "momo",
+    "say": "जानवरों के बच्चों के ख़ास नाम होते हैं! तैयार?",
+    "prop": {
+     "items": [
+      "🍼"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "बिल्ली के बच्चे को अंग्रेज़ी में क्या कहते हैं?",
+    "prop": {
+     "items": [
+      "🐱"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "किटन!",
+    "prop": {
+     "items": [
+      "🐱"
+     ],
+     "labels": [
+      "किटन"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "कुत्ते के बच्चे को क्या कहते हैं?",
+    "prop": {
+     "items": [
+      "🐶"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "पिल्ला! अंग्रेज़ी में पपी।",
+    "prop": {
+     "items": [
+      "🐶"
+     ],
+     "labels": [
+      "पिल्ला"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "मेंढक के बच्चे को क्या कहते हैं?",
+    "prop": {
+     "items": [
+      "🐸"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "momo",
+    "say": "टैडपोल! वह पानी में रहता है।",
+    "prop": {
+     "items": [
+      "🐸"
+     ],
+     "labels": [
+      "टैडपोल"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "और उल्लू के बच्चे को आउलेट कहते हैं। छोटी मोमो जैसा!",
+    "prop": {
+     "items": [
+      "@momo"
+     ],
+     "labels": [
+      "आउलेट"
+     ]
+    }
+   }
+  ],
+  "end": "जानवर एक्सपर्ट!",
+  "yt_title": "बिल्ली के बच्चे को क्या कहते हैं? | बोल्ट और मोमो #shorts",
+  "description": "बोल्ट और मोमो के साथ जानवरों के बच्चों के नाम सीखो! किटन, पिल्ला, टैडपोल और आउलेट।",
+  "tags": [
+   "जानवरों के बच्चे",
+   "baby animals hindi",
+   "बच्चों के लिए कार्टून",
+   "हिंदी कार्टून",
+   "kids quiz hindi",
+   "Bolt and Momo",
+   "बच्चों की पढ़ाई"
+  ],
+  "lang": "hi"
+ },
+ {
+  "id": "kids-science-2-float-sink",
+  "title": "Float or sink?",
+  "series": "Science Time",
+  "scene": "ocean",
+  "seed": 27,
+  "beats": [
+   {
+    "who": "bolt",
+    "say": "Experiment time! Will it float or sink?",
+    "prop": {
+     "items": [
+      "🧪",
+      "💧"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "A rubber duck?",
+    "prop": {
+     "items": [
+      "🦆"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "It floats! It's full of air.",
+    "prop": {
+     "items": [
+      "🦆"
+     ],
+     "labels": [
+      "floats"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "A stone?",
+    "prop": {
+     "items": [
+      "🪨"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "It sinks! It's heavy for its size.",
+    "prop": {
+     "items": [
+      "🪨"
+     ],
+     "labels": [
+      "sinks"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "An apple?",
+    "prop": {
+     "items": [
+      "🍎"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "It floats! Surprise!",
+    "prop": {
+     "items": [
+      "🍎"
+     ],
+     "labels": [
+      "floats"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "Try it in the bath with a grown-up!",
+    "prop": {
+     "items": [
+      "🛁"
+     ]
+    }
+   }
+  ],
+  "end": "Science star!",
+  "yt_title": "Float or sink? | Bolt & Momo Science Time #shorts",
+  "description": "Float or sink? A fun science experiment for kids with Bolt and Momo. Guess if a rubber duck, a stone and an apple float or sink.",
+  "tags": [
+   "float or sink",
+   "science for kids",
+   "experiments for kids",
+   "kids quiz",
+   "cartoon for kids",
+   "Bolt and Momo",
+   "STEM for kids"
+  ]
+ },
+ {
+  "id": "kids-science-2-float-sink-hi",
+  "title": "तैरेगा या डूबेगा?",
+  "series": "विज्ञान का समय",
+  "scene": "ocean",
+  "seed": 27,
+  "beats": [
+   {
+    "who": "bolt",
+    "say": "प्रयोग का समय! यह तैरेगा या डूबेगा?",
+    "prop": {
+     "items": [
+      "🧪",
+      "💧"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "रबर की बत्तख?",
+    "prop": {
+     "items": [
+      "🦆"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "तैरेगी! इसमें हवा भरी है।",
+    "prop": {
+     "items": [
+      "🦆"
+     ],
+     "labels": [
+      "तैरती है"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "पत्थर?",
+    "prop": {
+     "items": [
+      "🪨"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "डूबेगा! यह भारी है।",
+    "prop": {
+     "items": [
+      "🪨"
+     ],
+     "labels": [
+      "डूबता है"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "सेब?",
+    "prop": {
+     "items": [
+      "🍎"
+     ],
+     "countdown": 3
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "तैरेगा! है ना कमाल?",
+    "prop": {
+     "items": [
+      "🍎"
+     ],
+     "labels": [
+      "तैरता है"
+     ],
+     "marks": [
+      "✅"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "किसी बड़े के साथ नहाते समय कोशिश करो!",
+    "prop": {
+     "items": [
+      "🛁"
+     ]
+    }
+   }
+  ],
+  "end": "विज्ञान स्टार!",
+  "yt_title": "तैरेगा या डूबेगा? | बोल्ट और मोमो #shorts",
+  "description": "तैरेगा या डूबेगा? बोल्ट और मोमो के साथ बच्चों के लिए मज़ेदार विज्ञान प्रयोग।",
+  "tags": [
+   "विज्ञान",
+   "science in hindi",
+   "प्रयोग",
+   "बच्चों के लिए कार्टून",
+   "हिंदी कार्टून",
+   "Bolt and Momo",
+   "बच्चों की पढ़ाई"
+  ],
+  "lang": "hi"
+ },
+ {
+  "id": "kids-ai-4-robots-helpers",
+  "title": "What do robots do?",
+  "series": "AI for Kids",
+  "scene": "park",
+  "seed": 28,
+  "beats": [
+   {
+    "who": "momo",
+    "say": "Bolt, what do robots do all day?",
+    "prop": {
+     "items": [
+      "🤖",
+      "❓"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "Robots help people! Some build cars.",
+    "prop": {
+     "items": [
+      "🤖",
+      "🚗"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "Some clean floors, beep beep!",
+    "prop": {
+     "items": [
+      "🧹",
+      "🏠"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "Some explore Mars!",
+    "prop": {
+     "items": [
+      "🔴",
+      "🚀"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "And some talk to owls!",
+    "prop": {
+     "items": [
+      "@bolt",
+      "@momo"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "If you built a robot, what would it do?",
+    "prop": {
+     "items": [
+      "🛠️",
+      "💭"
+     ]
+    }
+   }
+  ],
+  "end": "Future inventor!",
+  "yt_title": "What do robots do? | Bolt & Momo AI for Kids #shorts",
+  "description": "What do robots do? Bolt the robot and Momo the owl explain how robots help people: building cars, cleaning floors and exploring Mars.",
+  "tags": [
+   "robots for kids",
+   "AI for kids",
+   "STEM for kids",
+   "technology for kids",
+   "cartoon for kids",
+   "Bolt and Momo",
+   "kids learning"
+  ]
+ },
+ {
+  "id": "kids-ai-4-robots-helpers-hi",
+  "title": "रोबोट क्या करते हैं?",
+  "series": "बच्चों के लिए एआई",
+  "scene": "park",
+  "seed": 28,
+  "beats": [
+   {
+    "who": "momo",
+    "say": "बोल्ट, रोबोट दिन भर क्या करते हैं?",
+    "prop": {
+     "items": [
+      "🤖",
+      "❓"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "रोबोट लोगों की मदद करते हैं! कुछ गाड़ियाँ बनाते हैं।",
+    "prop": {
+     "items": [
+      "🤖",
+      "🚗"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "कुछ फ़र्श साफ़ करते हैं, बीप बीप!",
+    "prop": {
+     "items": [
+      "🧹",
+      "🏠"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "कुछ मंगल ग्रह की खोज करते हैं!",
+    "prop": {
+     "items": [
+      "🔴",
+      "🚀"
+     ]
+    }
+   },
+   {
+    "who": "bolt",
+    "say": "और कुछ उल्लुओं से बातें करते हैं!",
+    "prop": {
+     "items": [
+      "@bolt",
+      "@momo"
+     ]
+    }
+   },
+   {
+    "who": "momo",
+    "say": "अगर तुम रोबोट बनाओ, तो वह क्या करेगा?",
+    "prop": {
+     "items": [
+      "🛠️",
+      "💭"
+     ]
+    }
+   }
+  ],
+  "end": "भविष्य के आविष्कारक!",
+  "yt_title": "रोबोट क्या करते हैं? | बोल्ट और मोमो #shorts",
+  "description": "रोबोट क्या करते हैं? बोल्ट रोबोट और मोमो उल्लू बताते हैं कि रोबोट लोगों की मदद कैसे करते हैं।",
+  "tags": [
+   "रोबोट",
+   "AI in hindi",
+   "बच्चों के लिए कार्टून",
+   "हिंदी कार्टून",
+   "technology hindi",
+   "Bolt and Momo",
+   "बच्चों की पढ़ाई"
+  ],
+  "lang": "hi"
  }
 ]
