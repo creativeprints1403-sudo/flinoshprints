@@ -111,11 +111,18 @@ def main():
         return
     try:
         print(f"Connected to Threads as @{get(user, fields='username', access_token=token).get('username')}.")
+    except urllib.error.HTTPError as e:
+        sys.exit(f"Can't reach the Threads account ({e.code}): {e.read().decode()[:500]}\n"
+                 "Make a new long-lived token in the Flinosh autopost app and save it as "
+                 "the THREADS_ACCESS_TOKEN secret.")
+    try:
+        # Meta only refreshes tokens that are at least 24 hours old, so a token
+        # that was just renewed fails here; that must not stop the post.
         days = get("refresh_access_token", grant_type="th_refresh_token",
                    access_token=token).get("expires_in", 0) // 86400
         print(f"Token valid for {days} more days.")
     except urllib.error.HTTPError as e:
-        sys.exit(f"Can't reach the Threads account ({e.code}): {e.read().decode()[:500]}")
+        print(f"Token not refreshed this run ({e.code}): {e.read().decode()[:300]}")
     if os.environ.get("CHECK_ONLY") == "true":
         print("Check only; nothing posted.")
         return
