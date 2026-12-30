@@ -1,0 +1,35 @@
+name: Threads one-off posts
+
+# Posts any new entry in social/threads-oneoff.json once (see scripts/post_threads_oneoff.py).
+on:
+  push:
+    branches: [main]
+    paths: [social/threads-oneoff.json]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: threads
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish new one-off posts
+        env:
+          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+        run: python3 scripts/post_threads_oneoff.py
+      - name: Record what was posted
+        if: always()
+        run: |
+          if [ -n "$(git status --porcelain social/)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+            git add social/
+            git commit -m "Record Threads one-off post"
+            git pull --rebase -q origin main
+            git push
+          fi
